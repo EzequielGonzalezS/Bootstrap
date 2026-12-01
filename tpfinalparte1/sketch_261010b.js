@@ -1,4 +1,4 @@
-https://youtu.be/N5dGlEmvVVE
+// https://youtu.be/N5dGlEmvVVE
 
 let pantallaActual = 0;
 let portada;
@@ -13,13 +13,13 @@ let pantallaDelTexto = -1;
 let velTexto = 2; 
 
 function preload() {
-  portada = loadImage("data/portada.png");
-  presentacion= loadImage("data/presentacion.png");
-  imageCreditos = loadImage("data/credito.jpeg");
-  sonido = loadSound("data/fondo.mp3");
+  portada = loadImage("portada.png");
+  presentacion= loadImage("presentacion.png");
+  imageCreditos = loadImage("credito.jpeg");
+  sonido = loadSound("fondo.mp3");
   
   for (let i = 0; i <=11 ; i++) {
-    imagenes[i] = loadImage("data/escena" + i + ".jpeg");
+    imagenes[i] = loadImage("escena" + i + ".jpeg");
   }
 }
  
