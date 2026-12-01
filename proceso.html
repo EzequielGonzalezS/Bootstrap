@@ -42,89 +42,49 @@
 <!-- etapas -->
 <main class="container">
 
-  <div class="accordion mb-5" id="etapas">
+  <details class="tarjeta" open>
+    <summary>1. El punto de partida</summary>
+    <p>Todo el proyecto parte de <em>El milagro secreto</em>, de Jorge Luis Borges: un escritor condenado a muerte, un tiempo que se detiene y una obra que necesita terminar. Con ese relato se hicieron dos trabajos: una aventura gráfica y un minijuego.</p>
+  </details>
 
-    <div class="accordion-item">
-      <h2 class="accordion-header">
-        <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#e1" aria-expanded="true" aria-controls="e1">1. El punto de partida</button>
-      </h2>
-      <div id="e1" class="accordion-collapse collapse show" data-bs-parent="#etapas">
-        <div class="accordion-body">
-          Todo el proyecto parte de <em>El milagro secreto</em>, de Jorge Luis Borges: un escritor condenado a muerte, un tiempo que se detiene y una obra que necesita terminar. Con ese relato se hicieron dos trabajos: una aventura gráfica y un minijuego.
-        </div>
-      </div>
+  <details class="tarjeta">
+    <summary>2. La aventura gráfica</summary>
+    <p>Es una historia interactiva con varios caminos y finales distintos. Cada pantalla combina un texto, una imagen y zonas donde hacer clic para avanzar o elegir. Está programada en p5.js.</p>
+  </details>
+
+  <details class="tarjeta">
+    <summary>3. El minijuego del laberinto</summary>
+    <p>En la segunda etapa una escena de la historia se convierte en un juego: hay que llevar a Hladík hasta la puerta sin que lo alcance el soldado que patrulla. Tiene dos resultados posibles (ganar o perder), controles con las flechas del teclado, instrucciones y un botón para volver a jugar.</p>
+  </details>
+
+  <details class="tarjeta">
+    <summary>4. Cómo está programado</summary>
+    <p>El laberinto es una matriz de 7 filas por 10 columnas: un <strong>1</strong> es pared, un <strong>0</strong> es camino y un <strong>2</strong> es la puerta. Cada parte del juego es una clase:</p>
+    <div class="table-responsive">
+      <table class="table align-middle mb-0">
+        <thead><tr><th>Clase</th><th>Qué hace</th></tr></thead>
+        <tbody>
+          <tr><td>Principal</td><td>Controla el juego: pantallas, botones y colisiones</td></tr>
+          <tr><td>Laberinto</td><td>Dibuja las paredes y los caminos a partir de la matriz</td></tr>
+          <tr><td>Jugador</td><td>Guarda la posición de Hladík y lo mueve con las flechas</td></tr>
+          <tr><td>Soldado</td><td>Patrulla el pasillo y da media vuelta al chocar con una pared</td></tr>
+          <tr><td>Puerta</td><td>Marca la salida del laberinto</td></tr>
+        </tbody>
+      </table>
     </div>
+  </details>
 
-    <div class="accordion-item">
-      <h2 class="accordion-header">
-        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#e2" aria-expanded="false" aria-controls="e2">2. La aventura gráfica</button>
-      </h2>
-      <div id="e2" class="accordion-collapse collapse" data-bs-parent="#etapas">
-        <div class="accordion-body">
-          Es una historia interactiva con varios caminos y finales distintos. Cada pantalla combina un texto, una imagen y zonas donde hacer clic para avanzar o elegir. Está programada en p5.js.
-        </div>
-      </div>
-    </div>
+  <details class="tarjeta">
+    <summary>5. Imágenes, tipografías y sonido</summary>
+    <p>Los fondos son ilustraciones en tonos cálidos de marrón y naranja, y los personajes y la puerta tienen su propio dibujo. Los textos del juego usan las tipografías Cinzel y Libre Baskerville, y hay una música de fondo que empieza al tocar el primer botón.</p>
+  </details>
 
-    <div class="accordion-item">
-      <h2 class="accordion-header">
-        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#e3" aria-expanded="false" aria-controls="e3">3. El minijuego del laberinto</button>
-      </h2>
-      <div id="e3" class="accordion-collapse collapse" data-bs-parent="#etapas">
-        <div class="accordion-body">
-          En la segunda etapa una escena de la historia se convierte en un juego: hay que llevar a Hladík hasta la puerta sin que lo alcance el soldado que patrulla. Tiene dos resultados posibles (ganar o perder), controles con las flechas del teclado, instrucciones y un botón para volver a jugar.
-        </div>
-      </div>
-    </div>
+  <details class="tarjeta">
+    <summary>6. Herramientas y publicación</summary>
+    <p>Los dos juegos están hechos con p5.js, y este sitio con HTML, CSS y Bootstrap. Todo está publicado en GitHub y se ve en línea gracias a GitHub Pages.</p>
+  </details>
 
-    <div class="accordion-item">
-      <h2 class="accordion-header">
-        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#e4" aria-expanded="false" aria-controls="e4">4. Cómo está programado</button>
-      </h2>
-      <div id="e4" class="accordion-collapse collapse" data-bs-parent="#etapas">
-        <div class="accordion-body">
-          <p>El laberinto es una matriz de 7 filas por 10 columnas: un <strong>1</strong> es pared, un <strong>0</strong> es camino y un <strong>2</strong> es la puerta. Cada parte del juego es una clase:</p>
-          <div class="table-responsive">
-            <table class="table align-middle mb-0">
-              <thead><tr><th>Clase</th><th>Qué hace</th></tr></thead>
-              <tbody>
-                <tr><td>Principal</td><td>Controla el juego: pantallas, botones y colisiones</td></tr>
-                <tr><td>Laberinto</td><td>Dibuja las paredes y los caminos a partir de la matriz</td></tr>
-                <tr><td>Jugador</td><td>Guarda la posición de Hladík y lo mueve con las flechas</td></tr>
-                <tr><td>Soldado</td><td>Patrulla el pasillo y da media vuelta al chocar con una pared</td></tr>
-                <tr><td>Puerta</td><td>Marca la salida del laberinto</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
-    </div>
-
-    <div class="accordion-item">
-      <h2 class="accordion-header">
-        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#e5" aria-expanded="false" aria-controls="e5">5. Imágenes, tipografías y sonido</button>
-      </h2>
-      <div id="e5" class="accordion-collapse collapse" data-bs-parent="#etapas">
-        <div class="accordion-body">
-          Los fondos son ilustraciones en tonos cálidos de marrón y naranja, y los personajes y la puerta tienen su propio dibujo. Los textos del juego usan las tipografías Cinzel y Libre Baskerville, y hay una música de fondo que empieza al tocar el primer botón.
-        </div>
-      </div>
-    </div>
-
-    <div class="accordion-item">
-      <h2 class="accordion-header">
-        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#e6" aria-expanded="false" aria-controls="e6">6. Herramientas y publicación</button>
-      </h2>
-      <div id="e6" class="accordion-collapse collapse" data-bs-parent="#etapas">
-        <div class="accordion-body">
-          Los dos juegos están hechos con p5.js, y este sitio con HTML, CSS y Bootstrap. Todo está publicado en GitHub y se ve en línea gracias a GitHub Pages.
-        </div>
-      </div>
-    </div>
-
-  </div>
-
-  <div class="text-center">
+  <div class="text-center mt-4">
     <a class="btn btn-contorno me-2" href="tpfinalparte1/index.html">Ver la aventura</a>
     <a class="btn btn-dorado" href="tpfinalparte2/index.html">Jugar el laberinto</a>
   </div>
